@@ -1,0 +1,38 @@
+body {
+  margin: 0;
+}
+
+.App {
+  display: grid;
+  border: 2px solid red;
+  width: 100vw;
+  height: 100vh;
+  text-align: center;
+
+  grid-template-rows: 100px 200px 100px 200px 1fr;
+  grid-template-areas:
+    "title"
+    "search"
+    "surprise"
+    "grid";
+}
+
+.Title {
+  border: 2px solid pink;
+  grid-area: title;
+}
+
+.PokeSearch {
+  border: 2px solid green;
+  grid-area: search;
+}
+
+.SurpriseMe {
+  border: 2px solid orange;
+  grid-area: surprise;
+}
+
+.PokeGrid {
+  border: 2px solid blue;
+  grid-area: grid;
+}
